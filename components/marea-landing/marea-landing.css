@@ -598,7 +598,7 @@ html {
    track renders the list twice back to back; animating exactly -50%
    loops seamlessly back to the start. */
 .ml-tmls-media {
-  width: 300px;
+  width: min(300px, 100%);
   aspect-ratio: 1;
   border-radius: 50%;
   overflow: hidden;
